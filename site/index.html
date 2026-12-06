@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ee">
+  <meta name="description" content="HonestTake is building a private human feedback service. Follow a fictional baker’s story to see how independent, paid reviewers could help you see your work differently.">
+  <title>HonestTake — Private feedback from real people</title>
+  <link rel="icon" href="assets/honesttake-favicon.png" type="image/png" sizes="64x64">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="book" viewBox="0 0 24 24">
+      <path d="M3 5.5c3.5-.7 6.4-.1 9 2.1 2.6-2.2 5.5-2.8 9-2.1v13c-3.5-.7-6.4-.1-9 2.1-2.6-2.2-5.5-2.8-9-2.1zM12 7.6v13"/>
+    </symbol>
+    <symbol id="lock" viewBox="0 0 24 24">
+      <rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/>
+    </symbol>
+    <symbol id="voices" viewBox="0 0 24 24">
+      <path d="M3 4.5h12a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H8l-4.5 3v-3H3a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1zM9.5 17h6l4 3v-3H21a1 1 0 0 0 1-1V9a1 1 0 0 0-1-1h-2"/>
+    </symbol>
+    <symbol id="follow-up" viewBox="0 0 24 24">
+      <path d="M9 5 3 10l6 5M4 10h8c6 0 9 3 9 9"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top" aria-label="HonestTake home">
+        <img src="assets/honesttake-wordmark.png" alt="" width="715" height="146">
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#approach">How it works</a>
+        <a href="#mira">Mira’s story</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <span class="status"><span aria-hidden="true"></span>In development</span>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span>Private human feedback</p>
+          <h1 id="hero-title">Real people.<br><em>Honest takes.</em></h1>
+          <p class="hero-intro">How does your work look to someone seeing it for the first time? We’re building a place to ask privately and hear what real people think.</p>
+          <div class="hero-actions">
+            <a class="button" href="#mira"><svg class="icon" aria-hidden="true"><use href="#book"/></svg>Read Mira’s story</a>
+            <a class="text-link" href="#approach">How it works</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="assets/perspectives.webp" width="1152" height="768" fetchpriority="high" alt="An editorial illustration of three overlapping human profiles in forest green, sage and clay.">
+        </div>
+      </div>
+    </section>
+
+    <section class="approach" id="approach" aria-labelledby="approach-title">
+      <h2 class="sr-only" id="approach-title">How HonestTake is designed to work</h2>
+      <ol class="wrap approach-list">
+        <li>
+          <span class="icon-disc"><svg class="icon" aria-hidden="true"><use href="#lock"/></svg></span>
+          <div><h3>Share privately</h3><p>One piece of work. One question.</p></div>
+        </li>
+        <li>
+          <span class="icon-disc"><svg class="icon" aria-hidden="true"><use href="#voices"/></svg></span>
+          <div><h3>Hear independent takes</h3><p>Real reviewers, paid for their time.</p></div>
+        </li>
+        <li>
+          <span class="icon-disc"><svg class="icon" aria-hidden="true"><use href="#follow-up"/></svg></span>
+          <div><h3>Ask a follow-up</h3><p>Find out what shaped an answer.</p></div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="story wrap" id="mira" aria-labelledby="story-title">
+      <p class="eyebrow"><span></span>A fictional customer story</p>
+      <h2 id="story-title">Mira’s weekend <em>bakery.</em></h2>
+      <p class="section-intro">A baker, a preorder flyer, and a question worth asking before it goes to print.</p>
+      <div class="story-layout">
+        <figure class="flyer">
+          <img src="assets/miras-bakery.jpg" width="1200" height="800" loading="lazy" alt="Croissants beside Mira’s draft flyer, which reads “Open Saturday.”">
+          <figcaption><span class="caption-rule"></span>Mira’s first draft, before feedback</figcaption>
+        </figure>
+        <div class="chapters">
+          <details name="mira-story" open>
+            <summary>The question<span class="toggle" aria-hidden="true"></span></summary>
+            <div class="chapter-copy"><p>Mira sells pastry boxes by preorder. In this example, she pays a one-time fee to share her draft privately with three reviewers. She has one question for them.</p>
+              <blockquote>“If you saw this flyer, how would you order a box?”</blockquote>
+              </div>
+          </details>
+          <details name="mira-story">
+            <summary>Three different readings<span class="toggle" aria-hidden="true"></span></summary>
+            <div class="chapter-copy"><p>Each reviewer responds independently. Here’s what the same flyer suggests to three different readers.</p>
+              <ul class="takes"><li>“I’d message you to reserve a box.”</li><li>“I’d walk in on Saturday morning.”</li><li>“I’d keep scrolling. Where do I pick it up?”</li></ul>
+            </div>
+          </details>
+          <details name="mira-story">
+            <summary>The follow-up<span class="toggle" aria-hidden="true"></span></summary>
+            <div class="chapter-copy"><p>Mira asks the second reader, “What made you think you could walk in?” They point to <strong>“Open Saturday.”</strong> To them, it sounded like shop hours.</p></div>
+          </details>
+          <details name="mira-story">
+            <summary>What Mira changes<span class="toggle" aria-hidden="true"></span></summary>
+            <div class="chapter-copy"><p>She replaces “Open Saturday” with <strong>“Pre-order by Friday for Saturday pickup.”</strong> She adds the pickup address. Her pastry boxes are the same. Now her readers know how to get one.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="use-cases" aria-labelledby="examples-title">
+      <div class="wrap examples-layout">
+        <div><p class="eyebrow"><span></span>Other uses</p><h2 id="examples-title">What would <br><em>you ask?</em></h2></div>
+        <dl class="examples">
+          <div><dt>A job seeker’s CV</dt><dd>“What would make you hesitate to shortlist me?”</dd></div>
+          <div><dt>A creator’s two thumbnails</dt><dd>“Which one would you click, and why?”</dd></div>
+          <div><dt>A founder’s landing page</dt><dd>“What would you need to know before trying this?”</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact-intro">
+        <div><p class="eyebrow"><span></span>Contact HonestTake</p><h2 id="contact-title">Get in <em>touch.</em></h2></div>
+        <div class="contact-note"><p>Have a question about the pilot, or a piece of work you’d like a fresh opinion on?</p><a href="mailto:hello@honesttake.in">hello@honesttake.in</a></div>
+      </div>
+      <div class="footer-line"><img class="footer-wordmark" src="assets/honesttake-wordmark.png" alt="HonestTake" width="715" height="146"><a href="#top">Back to top</a></div>
+    </div>
+  </footer>
+</body>
+</html>
