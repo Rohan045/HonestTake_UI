@@ -146,6 +146,7 @@ h1 em { white-space: nowrap; }
 .button:hover { background: #173627; }
 .text-link { padding-block: .5rem; color: var(--forest); font-size: .96rem; font-weight: 600; text-underline-offset: .32em; text-decoration-color: #90a08b; }
 .text-link:hover { text-decoration-color: currentColor; }
+.challenge-link { display: inline-flex; align-items: center; gap: .55rem; margin-top: .65rem; }
 .hero-art { mix-blend-mode: multiply; }
 .hero-art img {
   width: 100%;

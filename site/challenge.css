@@ -1,0 +1,152 @@
+/* The challenge shares the landing page's type, colour and focus styles. */
+.game-header {
+  min-height: 4.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.game-header .wordmark { width: min(40%, 10.5rem); }
+.game-header .text-link { font-size: .9rem; }
+.game { width: min(91%, 68rem); margin-block: clamp(1.8rem, 4vw, 3.25rem) 2rem; text-align: center; }
+.edition { justify-content: center; gap: .9rem; }
+.edition::before, .edition::after { content: ""; width: 2rem; height: 1px; background: #9aaa90; }
+h1 { margin: 1rem 0 .75rem; font-size: clamp(2.35rem, 7.9vw, 4.8rem); }
+h1:focus, #review-title:focus { outline: none; }
+.instructions { color: var(--muted); text-wrap: pretty; }
+button, textarea { font: inherit; color: inherit; }
+button {
+  cursor: pointer;
+  background: none;
+  border: 0;
+  padding: 0;
+  min-height: 2.75rem;
+  touch-action: manipulation;
+}
+.plain { font-size: .94rem; font-weight: 600; color: var(--forest); text-underline-offset: .22em; }
+.plain:hover { text-decoration: underline; }
+.plain span { display: inline-block; font-size: 1.2rem; vertical-align: -.05em; }
+.budget, .stepper, #breakdown { font-variant-numeric: tabular-nums; }
+.budget {
+  display: flex;
+  align-items: center;
+  gap: clamp(1rem, 3vw, 2.5rem);
+  margin: 1.65rem auto 1.25rem;
+  background: var(--sage);
+  color: var(--forest);
+  border: 1px solid #d1dbc9;
+  border-radius: .75rem;
+  padding: .5rem 1.5rem;
+}
+.budget strong { min-width: 6.6rem; text-align: left; font-size: 1.1rem; }
+.meter { flex: 1; display: flex; gap: .32rem; }
+.fern { --accent: #326449; }
+.butter { --accent: #bc5727; }
+.vinyl { --accent: #50619b; }
+.meter span { flex: 1; height: .75rem; border-radius: .2rem; background: var(--accent, #ccd7c4); }
+.cafes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.9rem, 1.8vw, 1.5rem); }
+.cafes article, .receipt {
+  border-radius: .9rem;
+  border: 1px solid #d9dbce;
+  background: #fffef9;
+  box-shadow: 0 3px 8px #233e3108;
+  text-align: left;
+}
+.cafes article { display: flex; flex-direction: column; }
+.scene {
+  aspect-ratio: 2.12;
+  border-radius: .85rem .85rem 0 0;
+  background: var(--sage) url("assets/cafe-scenes.jpg") center top / auto 305% no-repeat;
+}
+.butter .scene { background-position: center; }
+.vinyl .scene { background-position: center bottom; }
+.offer { padding: 1.35rem 1.35rem 1rem; flex: 1; }
+h2 { font-size: clamp(1.8rem, 2.5vw, 2.2rem); line-height: 1.13; letter-spacing: -.035em; }
+.offer h2 { color: var(--accent); }
+.offer p { font-size: .95rem; color: var(--muted); margin-top: .35rem; }
+.stepper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-inline: 1.35rem;
+  padding: .95rem 0 1.1rem;
+  border-top: 1px solid #e3e4db;
+}
+.stepper strong { font-size: 1.38rem; letter-spacing: -.03em; }
+.stepper button {
+  width: 2.75rem;
+  border: 1px solid var(--accent);
+  border-radius: 50%;
+  font-size: 1.55rem;
+  line-height: 1;
+  color: var(--accent);
+}
+.stepper .plus { background: var(--accent); color: white; }
+.stepper button[aria-disabled="true"] { color: #777d73; border-color: #d5d9d0; background: #f4f5ef; cursor: default; }
+.stepper button[aria-disabled="false"]:hover { filter: brightness(.86); }
+.actions { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: .7rem 1.75rem; margin-top: 1.6rem; }
+.actions .button { padding: .7rem 1.6rem; gap: 1rem; font-size: 1rem; }
+.actions span[aria-hidden] { font-size: 1.3rem; line-height: 1; }
+#next { min-width: 14rem; }
+.privacy { color: var(--muted); font-size: .85rem; margin: 1.3rem auto 0; text-wrap: pretty; }
+
+/* Use the same breakdown for the explanation and the finished summary. */
+.receipt { max-width: 34rem; margin: 1.8rem auto 0; padding: clamp(1.2rem, 4vw, 2.25rem); }
+.receipt h2 { color: var(--forest); }
+#insight { color: var(--muted); margin-top: .4rem; }
+#breakdown { margin-block: 1.2rem 1.5rem; border-block: 1px solid var(--rule); padding: .65rem 0; }
+#breakdown div { display: flex; align-items: center; justify-content: space-between; padding-block: .25rem; }
+#breakdown dt::before {
+  content: "";
+  display: inline-block;
+  width: .65rem;
+  height: .65rem;
+  border-radius: 50%;
+  background: var(--accent, #ccd7c4);
+  margin-right: .65rem;
+}
+#breakdown dd, .receipt label, .receipt h3 { font-size: 1rem; font-weight: 650; }
+textarea {
+  display: block;
+  resize: vertical;
+  width: 100%;
+  padding: .7rem;
+  margin-block: .6rem .45rem;
+  border: 1px solid #869381;
+  border-radius: .35rem;
+}
+#hint, #error { color: var(--muted); font-size: .88rem; }
+#error { color: #9c3519; font-weight: 600; }
+#quote { margin-top: .65rem; font-size: 1.45rem; line-height: 1.35; color: var(--forest); overflow-wrap: anywhere; white-space: pre-wrap; }
+@media (prefers-reduced-motion: no-preference) {
+  .stepper button, .meter span { transition: background-color .16s, transform .13s; }
+  .stepper button[aria-disabled="false"]:active { transform: scale(.92); }
+}
+@media (max-width: 50rem) {
+  .game-header { min-height: 4rem; }
+  .game { max-width: 35rem; }
+  .instructions { font-size: .95rem; }
+  .instructions br { display: none; }
+  .budget { position: sticky; top: .5rem; z-index: 1; padding: .25rem .8rem; gap: .65rem; margin-block: 1.1rem .9rem; }
+  .budget strong { min-width: auto; font-size: .98rem; }
+  .meter { gap: .15rem; }
+  .meter span { height: .58rem; }
+  .cafes { grid-template-columns: 1fr; }
+  .cafes article { display: grid; grid-template-columns: 32% 1fr; scroll-margin-top: 5rem; }
+  .scene { grid-row: span 2; aspect-ratio: auto; border-radius: .85rem 0 0 .85rem; }
+  .offer { padding: .95rem .95rem .6rem; }
+  .offer h2 { font-size: 1.62rem; }
+  .offer p { margin-top: .2rem; font-size: .88rem; line-height: 1.45; }
+  .stepper { margin-inline: .95rem; padding: .6rem 0 .7rem; }
+  .stepper strong { font-size: 1.2rem; }
+  .stepper button { scroll-margin-top: 5rem; }
+  .privacy p + p { margin-top: .4rem; }
+}
+@media (max-width: 23rem) {
+  .game-header .text-link { font-size: .8rem; }
+  .cafes article { grid-template-columns: 26% 1fr; }
+  .offer { padding-inline: .7rem; }
+  .stepper { margin-inline: .7rem; }
+  .actions { gap: .65rem; }
+  .actions .button { padding-inline: .85rem; }
+}
