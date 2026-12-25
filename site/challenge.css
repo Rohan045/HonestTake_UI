@@ -122,6 +122,18 @@ textarea {
   .stepper button, .meter span { transition: background-color .16s, transform .13s; }
   .stepper button[aria-disabled="false"]:active { transform: scale(.92); }
 }
+@media (min-width: 50.01rem) and (max-height: 54rem) {
+  .game-header { min-height: 3.75rem; }
+  .game { margin-block: 1.35rem .6rem; max-width: 64rem; }
+  h1 { font-size: 3.8rem; margin-block: .65rem .5rem; }
+  .budget { margin-block: 1.1rem 1rem; padding-block: .25rem; }
+  .scene { aspect-ratio: 2.35; }
+  .offer { padding: 1rem 1.2rem .75rem; }
+  .stepper { margin-inline: 1.2rem; padding-block: .65rem; }
+  .actions { margin-top: 1.1rem; }
+  .privacy { margin-top: .8rem; }
+  .receipt { margin-top: 1rem; padding-block: 1.25rem; }
+}
 @media (max-width: 50rem) {
   .game-header { min-height: 4rem; }
   .game { max-width: 35rem; }

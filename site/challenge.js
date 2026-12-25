@@ -69,19 +69,24 @@ function review() {
   const left = remaining();
   const most = Math.max(...cafes.map(cafe => cafe.amount));
   const leaders = cafes.filter(cafe => cafe.amount === most);
-  const names = leaders.map(cafe => cafe.name).join(" and ");
+  const names = leaders.length === cafes.length ? "all three cafés" : leaders.map(cafe => cafe.name).join(" and ");
   let insight;
   let question;
   if (left === budget) {
     insight = "You kept the full ₹1,000 and passed on all three cafés.";
     question = "What’s the main reason you kept it all?";
   } else if (leaders.length > 1) {
-    const group = leaders.length === cafes.length ? "all three cafés" : names;
-    insight = "You gave " + group + " equal top shares of " + money(most) + " each.";
+    insight = "You gave " + names + " " + money(most) + " each.";
     question = "What mattered most when you chose this split?";
   } else {
-    insight = names + " got " + money(most) + ", your largest café allocation.";
-    question = "What was the biggest reason for giving " + names + " the most?";
+    insight = most === budget
+      ? "You put all ₹1,000 toward " + names + "."
+      : "Of the three cafés, " + names + " got the most at " + money(most) + ".";
+    question = "What was the main reason you chose " + names + "?";
+  }
+  if (left > budget / 2 && left < budget) {
+    insight += " You kept " + money(left) + ".";
+    question = "What’s the main reason you kept most of your budget?";
   }
   byId("insight").textContent = insight;
   byId("question").textContent = question;

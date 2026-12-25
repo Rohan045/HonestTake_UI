@@ -211,3 +211,27 @@ The site should help an outreach recipient understand what is being built and ho
 - **Typefaces.** Newsreader sets headings and story quotations. DM Sans sets body text, links and controls. Local Latin WOFF2 files from Fontsource 5.3.0 and both SIL Open Font Licenses live in `site/assets/fonts/`. Visitors load all assets from the website itself.
 - **Founder walkthrough.** Open `site/index.html` in a browser. In the source, search for “If you saw this flyer” to find Mira’s question. Edit that sentence, save and refresh to see the change in the first chapter. In `site/styles.css`, the `.hero-layout` rule defines the opening spread, and the 48rem media query stacks it vertically on smaller screens.
 - **Verified locally.** The page and assets loaded in Edge from disk and over local HTTP. At widths of 320, 390, 768, 1024 and 1440 pixels, content fit within the viewport. The four story chapters responded to keyboard activation, navigation links reached their sections and the email link matched the supplied address. An automated desktop accessibility check with axe-core 4.11.0 reported zero violations in the tested state. The [project README](../README.md) explains local review and the intended deployment configuration.
+
+## 17. ₹1,000 Challenge demo
+
+**23 December 2026.** The founder requested a playable example where the choice itself expresses a preference. The landing page links to [the café challenge](../site/challenge.html). The demo uses three fictional cafés and ₹100 increments. Keeping some or all of the budget is a valid choice. Each café bundles several features, so the player's explanation matters when interpreting the split. Hypothetical allocations cannot establish real purchase intent.
+
+The demo uses plain JavaScript and local assets. It has no registration, purchases, rewards, analytics or answer collection. Choices and the reason stay in memory until restart or reload. Any future collection would require a separate decision about consent and data handling.
+
+**Local walkthrough.** Open [the landing page](../site/index.html) and follow “Play the ₹1,000 Challenge”. Use Tab and Enter or Space. Try keeping everything, splitting ₹500 each between two cafés, and spending only ₹100. Verify the remaining balance, edit the split, check that a blank reason is rejected, then give one reason and review the summary. Play again and check that the previous answer and amounts are gone. Repeat at phone and desktop widths. The browser should send no requests as you play.
+
+<details>
+<summary>Illustration source and prompt</summary>
+
+Built-in ImageGen produced the three panels in [cafe-scenes.jpg](../site/assets/cafe-scenes.jpg). The stylesheet displays one panel per café.
+
+```text
+Use case: illustration-story. Asset type: website illustration sprite, one portrait 4:5 print with THREE EQUAL HEIGHT, separate rectangular panoramic illustrations stacked vertically, touching exactly edge to edge, full bleed, no margins, no gutters. Each row is a full width wide illustration of a different dreamy café. First scene EXACTLY top third of image, second scene EXACTLY middle third, third scene EXACTLY bottom third. Straight horizontal edges.
+Style: a master illustrator's gorgeously detailed midcentury travel posters, graphic gouache and textured cut paper shapes with delicate dry-brush shadows, subtle screen print grain and dappled afternoon sunlight. Rich, harmonious, slightly muted palette with very dark accents. Full of personality, colourful, art-directed, thoughtfully composed with depth, instantly legible even at small sizes. Each independent scene invites you to sit down for coffee. Emphasize prominent foreground objects near the vertical center of each strip, avoid putting essential elements near the edges.
+TOP horizontal panel, botanical reading café in forest greens, cream and pale sage. A hot coffee in a big green ceramic cup on a warm wood table beside stacked books, lush leafy plants framing the scene, sunbeams through tall sunlit windows, cosy corner chairs and bookshelves behind.
+MIDDLE horizontal panel, golden orange and warm terracotta bakery café in the sun. Plump beautifully flaky, golden crescent croissants on trays in foreground, a terracotta and cream striped awning at the top of this scene, sunlight on a glass pastry counter full of tempting pastries, bakery shelves and hanging lights in the background.
+BOTTOM horizontal panel, periwinkle-blue and dusky indigo retro vinyl listening café. Closeup of a wooden turntable playing a black vinyl disc beside a tall glass of iced coffee on a wooden café counter. Wooden hi-fi speakers, shelves of vinyl records, hanging lamp with a warm orange accent and a relaxed blue café interior behind.
+No text or lettering anywhere, no signs, no brand marks, no numbers, no people, no border, no rounded corners, no white margins. Flat straight-on artwork.
+```
+
+</details>
